@@ -9,7 +9,7 @@ import {
   Dependencies,
 } from '@nestjs/common';
 import { PartyTablesService } from './party_tables.service';
-import { PartyTableDto } from './PartyTableDto.dto';
+import { PartyTableDto } from './party_tables.dto';
 
 @Controller('party_tables')
 @Dependencies(PartyTablesService)
