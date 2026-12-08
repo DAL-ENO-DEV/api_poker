@@ -17,7 +17,6 @@ import { UsersModule } from './users/users.module.js';
 
 import { PartyTablesController } from './party_tables/party_tables.controller';
 import { PartyTablesService } from './party_tables/party_tables.service';
-import { OrdersModule } from './orders/orders.module';
 import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { Player } from './entities/player.entity';
@@ -56,7 +55,6 @@ import { Player } from './entities/player.entity';
     }),
     UsersModule,
     AuthModule,
-    OrdersModule,
     //fin module d'authentification
     TypeOrmModule.forRoot({
       type: 'better-sqlite3',
