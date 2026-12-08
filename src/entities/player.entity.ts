@@ -5,8 +5,8 @@ export class Player {
   @PrimaryGeneratedColumn()
   id: number;
 
-  //   @Column()
-  //   name: string;
+  @Column({ nullable: false })
+  username: string;
 
   @Column()
   email: string;

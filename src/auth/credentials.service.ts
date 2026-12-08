@@ -16,12 +16,20 @@ export class CredentialsService {
   ) {}
 
   //ajout fonnction create appelé dans auth.controller.ts
-  async create(email: string, password: string) {
-    const player = this.repo.create({ email: email, password: password });
+  async create(username: string, email: string, password: string) {
+    const player = this.repo.create({
+      username: username,
+      email: email,
+      password: password,
+    });
     return this.repo.save(player);
   }
 
-  async register(email: string, password: string): Promise<User> {
+  async register(
+    username: string,
+    email: string,
+    password: string,
+  ): Promise<User> {
     if (await this.usersRepository.findByEmail(email)) {
       throw new ConflictException('Email already registered');
     }

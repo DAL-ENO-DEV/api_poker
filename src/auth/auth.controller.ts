@@ -31,6 +31,7 @@ export class AuthController {
   @UsePipes(new ValidationPipe({ whitelist: true }))
   async signUp(@Body() body: SignUpDto) {
     const user = await this.credentialsService.register(
+      body.username,
       body.email,
       body.password,
     );
@@ -38,7 +39,11 @@ export class AuthController {
     //await this.emailVerificationService.send(user);
 
     //await this.userService.create(body.email, body.password);
-    await this.credentialsService.create(body.email, body.password);
+    await this.credentialsService.create(
+      body.username,
+      body.email,
+      body.password,
+    );
     return user;
   }
 
