@@ -1,0 +1,95 @@
+
+> api_poker@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m16:18:10[0m] Starting compilation in watch mode...
+
+[[90m16:18:12[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrdersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthenticationModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +4ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPartyTablesController {/party_tables}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMeController {/me}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-up, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-in, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrdersController {/orders}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationRegistry: providers SessionAuth[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationStorage: in-memory stores (the default: state is lost on restart and not shared between instances)[39m
+[32m[Nest] 1804  - [39m07/12/2026 16:18:12 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +1ms[39m
+
+> api_poker@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m16:21:40[0m] Starting compilation in watch mode...
+
+[[90m16:21:42[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrdersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthenticationModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +4ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPartyTablesController {/party_tables}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMeController {/me}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-up, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-in, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrdersController {/orders}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationRegistry: providers SessionAuth[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationStorage: in-memory stores (the default: state is lost on restart and not shared between instances)[39m
+[32m[Nest] 5956  - [39m07/12/2026 16:21:42 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +0ms[39m
+[2J[3J[H[[90m16:31:18[0m] File change detected. Starting incremental compilation...
+
+[[90m16:31:18[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +11ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrdersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthenticationModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +5ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPartyTablesController {/party_tables}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/party_tables, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mMeController {/me}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-up, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/sign-in, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrdersController {/orders}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/orders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationRegistry: providers SessionAuth[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[AuthenticationModule] [39m[32mAuthenticationStorage: in-memory stores (the default: state is lost on restart and not shared between instances)[39m
+[32m[Nest] 18080  - [39m07/12/2026 16:31:19 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +1ms[39m

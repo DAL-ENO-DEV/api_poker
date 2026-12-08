@@ -9,6 +9,7 @@ import {
   Dependencies,
 } from '@nestjs/common';
 import { PartyTablesService } from './party_tables.service';
+import { PartyTableDto } from './PartyTableDto.dto';
 
 @Controller('party_tables')
 @Dependencies(PartyTablesService)
@@ -26,15 +27,11 @@ export class PartyTablesController {
   }
 
   @Post()
-  createOne(
-    @Body('name') name: string,
-    @Body('nb_players') nb_players: number = 0,
-    @Body('nb_max_players') nb_max_players: number = 5,
-  ) {
+  createOne(@Body() body: PartyTableDto) {
     return this.partyTablesService.createTable(
-      name,
-      nb_players,
-      nb_max_players,
+      body.name,
+      body.nb_players,
+      body.nb_max_players,
     );
   }
 

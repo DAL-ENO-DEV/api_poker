@@ -21,7 +21,7 @@ export class PartyTablesService {
     if (id <= this.list_of_party_tables.length && id > 0) {
       return this.list_of_party_tables[id - 1];
     }
-    return '❌ Erreur 404 - Table not found ';
+    return '❌ Erreur 404 - Table introuvable ... ';
   }
 
   createTable(
@@ -36,6 +36,8 @@ export class PartyTablesService {
       nb_max_players: nb_max_players,
     });
   }
+
+  rejoindreTable(id: number) {}
 
   getAll() {
     return this.list_of_party_tables;
