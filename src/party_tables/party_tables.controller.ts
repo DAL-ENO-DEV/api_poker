@@ -10,6 +10,7 @@ import {
 } from '@nestjs/common';
 import { PartyTablesService } from './party_tables.service';
 import { PartyTableDto } from './party_tables.dto';
+import { Public } from '@nestjs/authentication';
 
 @Controller('party_tables')
 @Dependencies(PartyTablesService)
@@ -36,6 +37,7 @@ export class PartyTablesController {
   }
 
   @Get()
+  @Public()
   findAll() {
     return this.partyTablesService.getAll();
   }

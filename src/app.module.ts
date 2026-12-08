@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ConfigModule } from '@nestjs/config';
+import { APP_GUARD } from '@nestjs/core';
 
 import {
   FileTemplateEngine,
@@ -20,6 +21,7 @@ import { PartyTablesService } from './party_tables/party_tables.service';
 import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { Player } from './entities/player.entity';
+
 
 @Module({
   imports: [
@@ -65,6 +67,11 @@ import { Player } from './entities/player.entity';
     }),
   ],
   controllers: [AppController, PartyTablesController],
-  providers: [AppService, PartyTablesService],
+  providers: [AppService, PartyTablesService,
+    // {
+    //   provide: APP_GUARD,
+    //   useClass: AuthGuard,
+    // },
+  ],
 })
 export class AppModule {}

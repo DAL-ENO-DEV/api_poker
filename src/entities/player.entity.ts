@@ -15,4 +15,7 @@ export class Player {
   @Exclude()
   @Column()
   password: string;
+
+  @Column({ nullable: true })
+  anniversaire: string;
 }
