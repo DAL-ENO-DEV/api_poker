@@ -27,7 +27,7 @@ export class TokensController {
     if (!user) {
       throw new UnauthorizedException('Invalid email or password');
     }
-    return this.tokenService.issue(user.id, {
+    return this.tokenService.issue(String(user.id), {
       method: 'password',
       // `amr` goes into this access token and into every refreshed one.
       claims: { amr: ['pwd'] },

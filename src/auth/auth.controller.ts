@@ -35,7 +35,7 @@ export class AuthController {
       body.email,
       body.password,
     );
-    await this.signInService.signIn(user.id, { method: 'password' });
+    await this.signInService.signIn(String(user.id), { method: 'password' });
     //await this.emailVerificationService.send(user);
 
     //await this.userService.create(body.email, body.password);
@@ -58,7 +58,7 @@ export class AuthController {
     if (!user) {
       throw new UnauthorizedException('Invalid email or password');
     }
-    const { session } = await this.signInService.signIn(user.id, {
+    const { session } = await this.signInService.signIn(String(user.id), {
       method: 'password',
     });
     return { mfaRequired: session.mfa === 'pending' };

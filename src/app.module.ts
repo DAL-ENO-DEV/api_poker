@@ -48,7 +48,7 @@ import { Player } from './entities/player.entity';
         key: 'SsCm9fNt1p089oSz2u82vN3pTz75wqEwEz5z4s32zpA=',
         issuer: 'https://api.example.com',
         audience: 'mobile-app',
-        ttl: '15m',
+        ttl: '6h',
       },
       refreshToken: false,
       //emailVerification: { url: `${process.env.APP_URL}/verify-email` },
