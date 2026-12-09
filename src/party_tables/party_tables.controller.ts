@@ -11,6 +11,7 @@ import {
 import { PartyTablesService } from './party_tables.service';
 import { PartyTableDto } from './party_tables.dto';
 import { CurrentUser } from '@nestjs/authentication';
+import { Public } from '@nestjs/authentication';
 
 @Controller('party_tables')
 @Dependencies(PartyTablesService)

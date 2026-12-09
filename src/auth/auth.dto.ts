@@ -11,6 +11,7 @@ export class SignUpDto {
   @IsString()
   @MinLength(3)
   @MaxLength(32)
+  @ApiProperty()
   username: string;
 
   @ApiProperty({
@@ -19,6 +20,7 @@ export class SignUpDto {
     format: 'email',
   })
   @IsEmail()
+  @ApiProperty()
   email: string;
 
   @ApiProperty({
@@ -31,7 +33,14 @@ export class SignUpDto {
   @IsString()
   @MinLength(12)
   @MaxLength(128)
+  @ApiProperty()
   password: string;
+
+  @IsString()
+  @MinLength(10)
+  @MaxLength(10)
+  @ApiProperty()
+  anniversaire: string;
 }
 
 export class SignInDto {
@@ -41,6 +50,7 @@ export class SignInDto {
     format: 'email',
   })
   @IsEmail()
+  @ApiProperty()
   email: string;
 
   @ApiProperty({
@@ -49,5 +59,9 @@ export class SignInDto {
     format: 'password',
   })
   @IsString()
+  @ApiProperty()
   password: string;
+
 }
+
+

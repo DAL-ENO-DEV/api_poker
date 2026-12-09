@@ -24,19 +24,18 @@ export class CredentialsService {
     description: 'The record has been successfully created.',
   })
   @ApiResponse({ status: 403, description: 'Forbidden.' })
-  async create(username: string, email: string, password: string) {
+  async create(username: string, email: string, password: string, anniversaire: string): Promise<Player> {
     const player = this.repo.create({
       username: username,
       email: email,
       password: await this.passwordHasher.hash(password),
+      anniversaire: anniversaire,
     });
     return this.repo.save(player);
   }
 
   async register(
-    username: string,
-    email: string,
-    password: string,
+username: string, email: string, password: string,
   ): Promise<Player> {
     if (await this.repo.findOne({ where: { email } })) {
       throw new ConflictException('Email already registered');
