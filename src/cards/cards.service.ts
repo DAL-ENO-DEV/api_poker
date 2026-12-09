@@ -1,9 +1,20 @@
 import { Injectable } from '@nestjs/common';
+import { ApiProperty } from '@nestjs/swagger';
 
-type Cards = {
+export class Cards {
+  @ApiProperty({
+    description:
+      'valeur de points de la carte : 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14',
+    example: 2,
+  })
   valeur: number;
+  @ApiProperty({
+    description: 'couleur de la carte :carreau, coeur, pique, trefle',
+    example: 'pique',
+    type: 'string',
+  })
   couleur: string;
-};
+}
 
 const forme = ['carreau', 'coeur', 'pique', 'trefle'];
 
@@ -17,22 +28,7 @@ for (let i = 0; i < forme.length; i++) {
 
 @Injectable()
 export class CardsService {
-  list_card: Cards[];
-  constructor() {
-    this.list_card = list_card;
+  getAllCards(): Cards[] {
+    return list_card;
   }
 }
-
-// @Injectable()
-// export class CardsServices {
-//   list_card: Cards[];
-//   constructor() {
-//     this.list_card = [
-//       { valeur: 2, couleur: 'carreau' },
-//       { valeur: 3, couleur: 'carreau' },
-//       { valeur: 2, couleur: 'coeur' },
-//       { valeur: 3, couleur: 'coeur' },
-//       // ...
-//     ];
-//   }
-// }

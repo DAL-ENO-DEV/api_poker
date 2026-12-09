@@ -20,9 +20,12 @@ import { PartyTablesService } from './party_tables/party_tables.service';
 import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { Player } from './entities/player.entity';
+import { CardsModule } from './cards/cards.module';
 
 @Module({
   imports: [
+    CardsModule,
+
     ConfigModule.forRoot(),
     // module d'envoi de mail
     //MailModule.forRootAsync({

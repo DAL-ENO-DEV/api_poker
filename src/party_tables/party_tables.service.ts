@@ -18,8 +18,11 @@ export class PartyTablesService {
   }
 
   getPartyOneTable(id: number) {
-    if (id <= this.list_of_party_tables.length && id > 0) {
-      return this.list_of_party_tables[id - 1];
+    let filteredTables = this.list_of_party_tables.filter(
+      (table) => table.id === id,
+    );
+    if (filteredTables.length > 0) {
+      return filteredTables[0];
     }
     return '❌ Erreur 404 - Table introuvable ... ';
   }
@@ -37,9 +40,19 @@ export class PartyTablesService {
     });
   }
 
-  rejoindreTable(id: number) {}
+  rejoindreTable(id: number, user: any) {
+    let filteredTables = this.list_of_party_tables.filter(
+      (table) => table.id === id,
+    );
+    if (filteredTables.length > 0) {
+      const table = filteredTables[0];
 
-  getAll() {
-    return this.list_of_party_tables;
+      if (table.nb_players < table.nb_max_players) {
+        table.nb_players++;
+        return `✅ ${user.username} a rejoint la table ${table.name} !`;
+      }
+      return `❌ La table ${table.name} est pleine !`;
+    }
+    return '❌ Erreur 404 - Table introuvable ... ';
   }
 }

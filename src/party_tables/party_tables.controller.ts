@@ -10,6 +10,7 @@ import {
 } from '@nestjs/common';
 import { PartyTablesService } from './party_tables.service';
 import { PartyTableDto } from './party_tables.dto';
+import { CurrentUser } from '@nestjs/authentication';
 
 @Controller('party_tables')
 @Dependencies(PartyTablesService)
@@ -35,8 +36,13 @@ export class PartyTablesController {
     );
   }
 
-  @Get()
-  findAll() {
-    return this.partyTablesService.getAll();
+  // @Get()
+  // findAll() {
+  //   return this.partyTablesService.getAll();
+  // }
+
+  @Get(':id/join')
+  rejoindreTable(@CurrentUser() user: any, @Param('id') id: number) {
+    return this.partyTablesService.rejoindreTable(id, user);
   }
 }
