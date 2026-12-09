@@ -35,9 +35,7 @@ export class CredentialsService {
   }
 
   async register(
-    username: string,
-    email: string,
-    password: string,
+username: string, email: string, password: string,
   ): Promise<Player> {
     if (await this.repo.findOne({ where: { email } })) {
       throw new ConflictException('Email already registered');
